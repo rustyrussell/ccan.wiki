@@ -1,0 +1,1 @@
+Junkcode is the area where code which isn't formatted as a module (yet?) lives.  Often it's simply because people don't have time to separate the code into a module, but it's still there for use and inspiration.
