@@ -14,6 +14,9 @@ Useful options for diagnosing a particular failure:
 * --target <testname>: only run a specific test (and its prerequisites)
 * -k <testname>: keep the temporary files for this test, or "all" for everything.
 
+Note that you can also suppress or add options to certain tests in
+your [[_info]] file.
+
 Here are the current ccanlint tests:
 
 ###Compulsory tests:
@@ -29,16 +32,16 @@ Here are the current ccanlint tests:
 
 ### Normal tests:
 
-* tests_exist: Module has test directory with tests in it
+* tests_exist: Module has test directory with [[Tests]] in it
 * tests_helpers_compile: Module test helper objects compile
 * tests_compile: Module tests compile
 * tests_pass: Module's run and api tests pass
-* tests_pass_valgrind: Module's run and api tests succeed under valgrind
+* [[tests_pass_valgrind]]: Module's run and api tests succeed under valgrind
 * tests_pass_valgrind_noleaks: Module's run and api tests have no memory leaks
 * tests_compile_coverage: Module tests compile with -fprofile-arcs -ftest-coverage
-* tests_coverage: Module's tests cover all the code
+* [[tests_coverage]]: Module's tests cover all the code
 * reduce_features: Produce config.h with reduced features
-* objects_build_with_stringchecks: Module compiles with extra ctype.h and str function checks
+* [[objects_build_with_stringchecks]]: Module compiles with extra ctype.h and str function checks
 * objects_build_without_features: Module object files can be built (without features)
 * no_trailing_whitespace: Module's source code has no trailing whitespace
 * license_exists: Module has License: entry in _info, and LICENSE symlink/file

@@ -9,6 +9,8 @@ The following sections in the comment are standard:
 5. License: See [[Licenses]].  This can be anything, but [[ccanlint]] recognizes certain ones and
    checks them against the LICENSE symlink, ccan dependencies, and files.
 6. Example: A fully-compilable example, tested by [[ccanlint]] and published on the web page.  See [[ccanlint/examples]].
+7. Ccanlint: Options for Ccanlint, one per line, most commonly of form
+   "<testname> FAIL" to indicate a known failure.
 
 The rest is a standard C program, which prints out multi-line answers given a single command line argument.  The currently-defined arguments are:
 
