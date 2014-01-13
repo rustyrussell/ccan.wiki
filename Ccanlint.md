@@ -1,11 +1,13 @@
 ccanlint is a complex tool, whose main job is to help you write better modules.  It runs a series of tests, each of which has a score associated with it.  Without any options, it simply reports the total score for your module in the current directory, unless something fails badly.
 
+See also, the ccanlint [man page](https://github.com/rustyrussell/ccan/blob/master/doc/ccanlint.1.txt).
+
 Here's a brief synopsis of ccanlint common options:
 
 * -v: verbose.  This shows the score for each test which wasn't perfect.  Specified multiple times gives
   more information (above -vv is mainly for debugging ccanlint itself).
 * -s: score mode.  Simply report the score, don't try to help.
-* -d <directory>: the directory the module is in, rather than the current directory.
+* <directory>: the directory the module is in, rather than the current directory.
 * -l: list all the tests and a simple description.
 
 Useful options for diagnosing a particular failure:
