@@ -7,7 +7,7 @@ Here's a brief synopsis of ccanlint common options:
 * -v: verbose.  This shows the score for each test which wasn't perfect.  Specified multiple times gives
   more information (above -vv is mainly for debugging ccanlint itself).
 * -s: score mode.  Simply report the score, don't try to help.
-* <directory>: the directory the module is in, rather than the current directory.
+* &lt;directory&gt;...: the directory/directories the module is in, rather than the current directory.
 * -l: list all the tests and a simple description.
 
 Useful options for diagnosing a particular failure:
