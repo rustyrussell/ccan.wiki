@@ -16,6 +16,7 @@ The rest is a standard C program, which prints out multi-line answers given a si
 
 1. depends.  Print out the dependencies, one per line.  Other CCAN modules have a ccan/ prefix, otherwise it's the commonly preferred name of the external dependency (those are currently for human consumption).  Exit with status 0.
 2. libs (optional).  Print out any libraries required, one per line.  These will be given as arguments following "-l" on the link line.  Exit with status 0.
-3. Any unsupported option should cause an non-0 exit status.
+3. cflags (optional). Print out any extra flags that might be required to cleanly compile, one per line. Exit with status 0.
+4. Any unsupported option should cause an non-0 exit status.
 
 Why an executable program?  Because dependencies are platform and even configuration dependent, and can require complex calculations to determine them.  Since every CCAN author knows C, it seems the logical choice.
